@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICAI Rocket Team</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="top-nav">
+        <div class="logo-block">
+            <img src="assets/logo.jpg" alt="Logo ICAI Rocket Team" class="logo">
+            <div class="wordmark">
+                <span class="siglas">IRT</span>
+                <span class="nombre">ICAI Rocket Team</span>
+            </div>
+        </div>
+        <button class="nav-toggle" aria-label="Abrir menú">☰</button>
+        <nav class="main-nav" aria-label="Navegación principal">
+            <a href="#vision">Visión</a>
+            <a href="#proyectos">Proyectos</a>
+            <a href="#equipo">Equipo</a>
+            <a href="#eventos">Eventos</a>
+            <a href="#patrocinadores">Patrocinadores</a>
+            <a href="#contacto" class="cta">Únete</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div class="hero__text" data-animate>
+                <h1>Impulsando la cohetería universitaria en España</h1>
+                <p>Más de 30 estudiantes de ICAI y la Universidad Pontificia Comillas diseñan, construyen y lanzan cohetes de alto rendimiento para competir a nivel internacional.</p>
+                <div class="hero__actions">
+                    <a class="button primary" href="#contacto">Quiero unirme</a>
+                    <a class="button secondary" href="#proyectos">Ver proyectos</a>
+                </div>
+            </div>
+            <div class="hero__stats">
+                <div class="card" data-animate>
+                    <span class="label">Altura máxima alcanzada</span>
+                    <span class="value">3.2 km</span>
+                </div>
+                <div class="card" data-animate>
+                    <span class="label">Estudiantes activos</span>
+                    <span class="value">30+</span>
+                </div>
+                <div class="card" data-animate>
+                    <span class="label">Competiciones</span>
+                    <span class="value">EUROC, C'sPACE</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="vision">
+            <div class="section__header">
+                <h2>Nuestra misión</h2>
+                <p>Formar a la próxima generación de ingenieros y divulgadores del espacio mediante proyectos reales de cohetería y sistemas asociados.</p>
+            </div>
+            <div class="grid three">
+                <article class="feature" data-animate>
+                    <h3>Diseño holístico</h3>
+                    <p>Integramos aerodinámica, propulsión, estructuras, control y recuperación en cada proyecto para optimizar el rendimiento de nuestros vehículos.</p>
+                </article>
+                <article class="feature" data-animate>
+                    <h3>Aprendizaje aplicado</h3>
+                    <p>Transformamos la teoría en práctica con simulaciones, fabricación y campañas de lanzamiento en colaboración con la industria aeroespacial.</p>
+                </article>
+                <article class="feature" data-animate>
+                    <h3>Divulgación y comunidad</h3>
+                    <p>Organizamos talleres, charlas y demostraciones para inspirar vocaciones STEM en colegios y centros universitarios.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section alt" id="proyectos">
+            <div class="section__header">
+                <h2>Proyectos destacados</h2>
+                <p>Cada cohete supone un nuevo desafío técnico y un reto formativo para todo el equipo.</p>
+            </div>
+            <div class="timeline">
+                <div class="milestone" data-animate>
+                    <div class="milestone__tag">2022</div>
+                    <h3>Proyecto Selene</h3>
+                    <p>Primer cohete supersónico del equipo con sistemas de telemetría en tiempo real y recuperación dual mediante paracaídas.</p>
+                </div>
+                <div class="milestone" data-animate>
+                    <div class="milestone__tag">2023</div>
+                    <h3>Proyecto Aether</h3>
+                    <p>Desarrollo de motor híbrido propio y estructura optimizada en fibra de carbono para aumentar la carga útil.</p>
+                </div>
+                <div class="milestone" data-animate>
+                    <div class="milestone__tag">2024</div>
+                    <h3>Proyecto Icarus</h3>
+                    <p>Compitiendo en la European Rocketry Challenge (EUROC) con un sistema de guiado activo y despliegue automatizado.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="equipo">
+            <div class="section__header">
+                <h2>Cómo nos organizamos</h2>
+                <p>La colaboración es nuestro combustible. Descubre los equipos que hacen posible cada misión.</p>
+            </div>
+            <div class="accordion" role="list">
+                <article class="accordion-item" data-animate>
+                    <h3>
+                        <button class="accordion-trigger" aria-expanded="false" aria-controls="panel-avionica" id="accordion-avionica">
+                            <span>Aviónica</span>
+                            <span class="chevron" aria-hidden="true"></span>
+                        </button>
+                    </h3>
+                    <div class="accordion-panel" id="panel-avionica" role="region" aria-labelledby="accordion-avionica">
+                        <p>Diseñamos la electrónica de vuelo, sensores y sistemas de comunicaciones que monitorizan el cohete en tiempo real. Desde la integración de PCBs hasta el software embarcado, garantizamos que cada misión despegue con datos precisos.</p>
+                    </div>
+                </article>
+                <article class="accordion-item" data-animate>
+                    <h3>
+                        <button class="accordion-trigger" aria-expanded="false" aria-controls="panel-business" id="accordion-business">
+                            <span>Business Strategy</span>
+                            <span class="chevron" aria-hidden="true"></span>
+                        </button>
+                    </h3>
+                    <div class="accordion-panel" id="panel-business" role="region" aria-labelledby="accordion-business">
+                        <p>Gestionamos la estrategia de patrocinio, la relación con empresas y la comunicación externa. Coordinamos eventos, redes sociales y la planificación financiera para asegurar la sostenibilidad del equipo.</p>
+                    </div>
+                </article>
+                <article class="accordion-item" data-animate>
+                    <h3>
+                        <button class="accordion-trigger" aria-expanded="false" aria-controls="panel-propulsion" id="accordion-propulsion">
+                            <span>Propulsión</span>
+                            <span class="chevron" aria-hidden="true"></span>
+                        </button>
+                    </h3>
+                    <div class="accordion-panel" id="panel-propulsion" role="region" aria-labelledby="accordion-propulsion">
+                        <p>Investigamos y desarrollamos motores híbridos y sólidos, probamos configuraciones en banco y validamos el rendimiento de las etapas propulsivas. Nuestro objetivo es maximizar el empuje manteniendo la seguridad.</p>
+                    </div>
+                </article>
+                <article class="accordion-item" data-animate>
+                    <h3>
+                        <button class="accordion-trigger" aria-expanded="false" aria-controls="panel-aerodinamica" id="accordion-aerodinamica">
+                            <span>Aerodinámica / Diseño</span>
+                            <span class="chevron" aria-hidden="true"></span>
+                        </button>
+                    </h3>
+                    <div class="accordion-panel" id="panel-aerodinamica" role="region" aria-labelledby="accordion-aerodinamica">
+                        <p>Realizamos simulaciones CFD, optimizamos la geometría del vehículo y desarrollamos el diseño industrial del cohete. Además, trabajamos la imagen visual de cada misión para comunicarla con impacto.</p>
+                    </div>
+                </article>
+                <article class="accordion-item" data-animate>
+                    <h3>
+                        <button class="accordion-trigger" aria-expanded="false" aria-controls="panel-recovery" id="accordion-recovery">
+                            <span>Recovery</span>
+                            <span class="chevron" aria-hidden="true"></span>
+                        </button>
+                    </h3>
+                    <div class="accordion-panel" id="panel-recovery" role="region" aria-labelledby="accordion-recovery">
+                        <p>Diseñamos y probamos los sistemas de recuperación: paracaídas, eyección, avionics redundantes y procedimientos de rescate. Buscamos recuperar cada cohete en perfecto estado para aprender y reutilizar componentes.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section alt" id="eventos">
+            <div class="section__header">
+                <h2>Próximos eventos</h2>
+                <p>Actividades abiertas para que la comunidad de Comillas viva de cerca la cohetería universitaria.</p>
+            </div>
+            <div class="events-list">
+                <article class="event-card" data-animate>
+                    <span class="event-card__date">Noviembre · Fecha por confirmar</span>
+                    <h3 class="event-card__title">Lanzamiento de nuestro primer cohete</h3>
+                    <p class="event-card__description">Acompáñanos en la campaña de lanzamiento inaugural del equipo. Presentaremos el vehículo, realizaremos pruebas en tierra y retransmitiremos el despegue con comentarios técnicos del equipo.</p>
+                    <span class="event-card__tag">Abierto a miembros del equipo</span>
+                </article>
+                <article class="event-card" data-animate>
+                    <span class="event-card__date">Fecha por confirmar · Aula por confirmar</span>
+                    <h3 class="event-card__title">Charla con la Agencia Espacial Española</h3>
+                    <p class="event-card__description">Sesión divulgativa con Isabel Vera Trallero de la Agencia Espacial Española para explorar oportunidades profesionales, proyectos nacionales y cómo España colabora con el ecosistema espacial.</p>
+                    <span class="event-card__tag">Entrada libre para alumnos de Comillas</span>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" id="patrocinadores">
+            <div class="section__header">
+                <h2>Patrocinadores y colaboradores</h2>
+                <p>Aliados estratégicos que nos ayudan a convertir ideas en cohetes reales.</p>
+            </div>
+            <div class="partners">
+                <a class="partner" data-animate href="https://altair.com.es/" target="_blank" rel="noopener">
+                    <img src="assets/Logo_Altair.png" alt="Altair">
+                </a>
+                <a class="partner" data-animate href="https://www.comillas.edu/" target="_blank" rel="noopener">
+                    <img src="assets/Logo_Comillas.png" alt="Universidad Pontificia Comillas">
+                </a>
+                <a class="partner" data-animate href="https://www.we-online.com/en?srsltid=AfmBOor0bPkfnywl008zsRop6ACfpIWTFo1qkwkJEEnJYlgFAjLGPNEv" target="_blank" rel="noopener">
+                    <img src="assets/Logo_Wurth.png" alt="Würth Elektronik">
+                </a>
+            </div>
+        </section>
+
+        <section class="cta-section" id="contacto" data-animate>
+            <h2>¿Listo para despegar con nosotros?</h2>
+            <p>Buscamos estudiantes motivados y empresas que quieran impulsar la cohetería española.</p>
+            <div class="cta-section__options">
+                <a class="button primary" href="mailto:icairocketteam@gmail.com">Escríbenos</a>
+                <a class="button secondary" href="https://www.linkedin.com/company/icai-rocket-team/" target="_blank" rel="noopener">Síguenos en LinkedIn</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <span>&copy; <span id="year"></span> ICAI Rocket Team. Todos los derechos reservados.</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
